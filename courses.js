@@ -78,8 +78,8 @@ BioLab.COURSES = [
   { id: 'robo', name: 'Robotics 1',
     blurb: 'Tools for each Robotics 1 challenge: timing a program, motors and gears, sensors and collisions.',
     units: [
-      { n: 'Unit 1', t: 'Obstacle course: program by time', ids: ['botdrive', 'motion1d', 'circular'] },
-      { n: 'Unit 2', t: 'Delivery bot: motors and circuits', ids: ['botdrive', 'circuit', 'magnetism'] },
+      { n: 'Unit 1', t: 'Obstacle course: program by time', ids: ['botdrive', 'motion1d', 'circular'], links: [{ href: 'story/domino.html', title: 'How fast can a robot set up 100,000 dominoes?', label: 'PhysLab story', text: 'Rates, 300 at once, finding the bottleneck, and why precision matters.', kind: 'Story' }] },
+      { n: 'Unit 2', t: 'Delivery bot: motors and circuits', ids: ['botdrive', 'circuit', 'magnetism'], links: [{ href: 'story/domino.html', title: 'How fast can a robot set up 100,000 dominoes?', label: 'PhysLab story', text: 'Rates, 300 at once, finding the bottleneck, and why precision matters.', kind: 'Story' }] },
       { n: 'Unit 3', t: 'Racing bot: gears and torque', ids: ['gears', 'rotation', 'torque', 'power', 'friction'] },
       { n: 'Unit 4', t: 'Soccer bot: collisions and kicks', ids: ['collisions', 'impulse', 'projectile'], links: [{ href: 'story/cannon.html', title: 'Can you sink the shot?', label: 'PhysLab story', text: 'A tennis-ball launcher at an angle: components, 45°, two angles that work, and real air.', kind: 'Story' }] },
       { n: 'Unit 5', t: 'Lifting bot: ramps and power', ids: ['power', 'incline', 'gears'] }
