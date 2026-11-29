@@ -48,7 +48,7 @@ BioLab.COURSES = [
       { n: 'Unit 5', t: 'Torque and rotational dynamics', ids: ['torque', 'rotation'] },
       { n: 'Unit 6', t: 'Energy and momentum of rotating systems', ids: ['rotation'] },
       { n: 'Unit 7', t: 'Oscillations', ids: ['pendulum', 'springs'] },
-      { n: 'Unit 8', t: 'Fluids', ids: ['buoyancy', 'fluidflow'] }
+      { n: 'Unit 8', t: 'Fluids', ids: ['buoyancy', 'fluidflow'], links: [{ href: 'story/vacuum.html', title: 'Can air alone fire a ping-pong ball?', label: 'PhysLab story', text: 'Pressure = force ÷ area, from one LEGO brick to a vacuum cannon, and why Denver’s air pushes less.', kind: 'Story' }] }
     ],
     further: ['rocket', 'chaos', 'relativity', 'photoelectric', 'doubleslit'] },
   { id: 'apc',finals:[{"t": "AP Physics C fall final review", "units": [0, 1, 2], "note": "Covers kinematics, Newton’s laws, work, energy and momentum. Add rotation if your class has reached it. Your teacher decides what is on the final, so check the study guide."}], name: 'AP Physics C',
@@ -71,7 +71,7 @@ BioLab.COURSES = [
       { n: 'Unit 2', t: 'Structures: the roof truss', ids: ['forces', 'twobody', 'incline'], links: [{ href: 'https://rjedtech.github.io/Raider-MathLab/truss', title: 'Truss forces', label: 'Raider MathLab', text: 'Find the force in each member of a roof truss.', kind: 'MathLab' }, { href: 'https://rjedtech.github.io/Raider-MathLab/ramp', title: 'Ramp slope', label: 'Raider MathLab', text: 'Rise, run and the angle of a ramp.', kind: 'MathLab' }] },
       { n: 'Unit 3', t: 'Earthquake tower and vibrations', ids: ['quaketower', 'springs', 'pendulum'] },
       { n: 'Unit 4', t: 'Mousetrap car: energy, gears and friction', ids: ['gears', 'skatepark', 'power', 'friction', 'rotation', 'torque'], links: [{ href: 'story/mousetrap.html', title: 'How does one ball set off 4,000 traps?', label: 'PhysLab story', text: 'One mousetrap’s energy, a car that doesn’t spin its wheels, then chain reactions.', kind: 'Story' }] },
-      { n: 'Unit 5', t: 'Aerospace, fluids and the egg drop', ids: ['projectile', 'fluidflow', 'rocket', 'impulse'], links: [{ href: 'story/eggdrop.html', title: 'Can an egg survive a fall from space?', label: 'PhysLab story', text: 'An egg from 30.5 km up: drag, end speed, impulse, then design your own egg drop.', kind: 'Story' }] },
+      { n: 'Unit 5', t: 'Aerospace, fluids and the egg drop', ids: ['projectile', 'fluidflow', 'rocket', 'impulse'], links: [{ href: 'story/eggdrop.html', title: 'Can an egg survive a fall from space?', label: 'PhysLab story', text: 'An egg from 30.5 km up: drag, end speed, impulse, then design your own egg drop.', kind: 'Story' }, { href: 'story/vacuum.html', title: 'Can air alone fire a ping-pong ball?', label: 'PhysLab story', text: 'Pressure = force ÷ area, from one LEGO brick to a vacuum cannon, and why Denver’s air pushes less.', kind: 'Story' }] },
       { n: 'Unit 6', t: 'Final design project', ids: ['quaketower', 'gears', 'impulse'] }
     ],
     further: ['collisions', 'buoyancy'] },
