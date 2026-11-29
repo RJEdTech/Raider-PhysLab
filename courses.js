@@ -15,7 +15,7 @@ BioLab.COURSES = [
     blurb: 'Tools in the order Physics covers them, unit by unit.',
     units: [
       { n: 'Unit 1', t: 'One-dimensional motion', ids: ['motion1d', 'freefall'], links: [{ lesson: true, href: 'https://jackson-classroom.github.io/physics/1d-kinematics/position-time-graphs/', title: 'Position–time graphs', label: 'Mr. Jackson’s lesson', text: 'Read the graph, then walk the graph: slope, distance and displacement.', kind: 'Lesson' }] },
-      { n: 'Unit 2', t: 'Two-dimensional motion and projectiles', ids: ['vectors2d', 'projectile'] },
+      { n: 'Unit 2', t: 'Two-dimensional motion and projectiles', ids: ['vectors2d', 'projectile'], links: [{ href: 'story/cannon.html', title: 'Can you sink the shot?', label: 'PhysLab story', text: 'A tennis-ball launcher at an angle: components, 45°, two angles that work, and real air.', kind: 'Story' }] },
       { n: 'Unit 3', t: 'Forces and Newton’s laws', ids: ['forces', 'friction', 'atwood', 'incline', 'elevator', 'twobody'], links: [{ lesson: true, href: 'https://jackson-classroom.github.io/physics/forces/newtons-first-law/', title: 'Newton’s first law', label: 'Mr. Jackson’s lesson', text: 'Free-body diagrams: balanced or unbalanced?', kind: 'Lesson' }, { lesson: true, href: 'https://jackson-classroom.github.io/physics/forces/net-force/', title: 'Net force and F = ma', label: 'Mr. Jackson’s lesson', text: 'Find the net force, then the acceleration.', kind: 'Lesson' }] },
       { n: 'Unit 4', t: 'Circular motion and gravity', ids: ['circular', 'gravity'] },
       { n: 'Unit 5', t: 'Work, power and energy', ids: ['skatepark', 'power', 'workenergy'] },
@@ -28,7 +28,7 @@ BioLab.COURSES = [
     blurb: 'Tools in the order Honors Physics covers them: first semester, then second.',
     units: [
       { n: 'Unit 1', t: 'One-dimensional motion', ids: ['motion1d', 'freefall', 'linearize'] },
-      { n: 'Unit 2', t: 'Two-dimensional motion', ids: ['vectors2d', 'projectile'] },
+      { n: 'Unit 2', t: 'Two-dimensional motion', ids: ['vectors2d', 'projectile'], links: [{ href: 'story/cannon.html', title: 'Can you sink the shot?', label: 'PhysLab story', text: 'A tennis-ball launcher at an angle: components, 45°, two angles that work, and real air.', kind: 'Story' }] },
       { n: 'Unit 3', t: 'Forces and Newton’s laws', ids: ['forces', 'friction', 'incline', 'elevator', 'twobody', 'atwood'] },
       { n: 'Unit 4', t: 'Circular motion and gravity', ids: ['circular', 'gravity'] },
       { n: 'Unit 5', t: 'Work, power and energy', ids: ['skatepark', 'power', 'workenergy', 'springs'] },
@@ -41,7 +41,7 @@ BioLab.COURSES = [
   { id: 'ap1',finals:[{"t": "AP Physics 1 fall final review", "units": [0, 1, 2, 3], "note": "Covers AP Units 1 to 4: kinematics, dynamics, energy and momentum. Your teacher decides what is on the final, so check the study guide."}], name: 'AP Physics 1',
     blurb: 'Tools in the order AP Physics 1 covers them, matching the AP units.',
     units: [
-      { n: 'Unit 1', t: 'Kinematics', ids: ['motion1d', 'freefall', 'vectors2d', 'projectile', 'linearize'] },
+      { n: 'Unit 1', t: 'Kinematics', ids: ['motion1d', 'freefall', 'vectors2d', 'projectile', 'linearize'], links: [{ href: 'story/cannon.html', title: 'Can you sink the shot?', label: 'PhysLab story', text: 'A tennis-ball launcher at an angle: components, 45°, two angles that work, and real air.', kind: 'Story' }] },
       { n: 'Unit 2', t: 'Force and translational dynamics', ids: ['forces', 'friction', 'incline', 'elevator', 'atwood', 'twobody', 'circular', 'gravity'] },
       { n: 'Unit 3', t: 'Work, energy and power', ids: ['skatepark', 'power', 'workenergy', 'springs'] },
       { n: 'Unit 4', t: 'Linear momentum', ids: ['collisions', 'impulse'] },
@@ -81,7 +81,7 @@ BioLab.COURSES = [
       { n: 'Unit 1', t: 'Obstacle course: program by time', ids: ['botdrive', 'motion1d', 'circular'] },
       { n: 'Unit 2', t: 'Delivery bot: motors and circuits', ids: ['botdrive', 'circuit', 'magnetism'] },
       { n: 'Unit 3', t: 'Racing bot: gears and torque', ids: ['gears', 'rotation', 'torque', 'power', 'friction'] },
-      { n: 'Unit 4', t: 'Soccer bot: collisions and kicks', ids: ['collisions', 'impulse', 'projectile'] },
+      { n: 'Unit 4', t: 'Soccer bot: collisions and kicks', ids: ['collisions', 'impulse', 'projectile'], links: [{ href: 'story/cannon.html', title: 'Can you sink the shot?', label: 'PhysLab story', text: 'A tennis-ball launcher at an angle: components, 45°, two angles that work, and real air.', kind: 'Story' }] },
       { n: 'Unit 5', t: 'Lifting bot: ramps and power', ids: ['power', 'incline', 'gears'] }
     ],
     further: ['sound', 'induction'] }
