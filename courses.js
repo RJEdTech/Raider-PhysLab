@@ -18,7 +18,7 @@ BioLab.COURSES = [
       { n: 'Unit 2', t: 'Two-dimensional motion and projectiles', ids: ['vectors2d', 'projectile'], links: [{ href: 'story/cannon.html', title: 'Can you sink the shot?', label: 'PhysLab story', text: 'A tennis-ball launcher at an angle: components, 45°, two angles that work, and real air.', kind: 'Story' }] },
       { n: 'Unit 3', t: 'Forces and Newton’s laws', ids: ['forces', 'friction', 'atwood', 'incline', 'elevator', 'twobody'], links: [{ lesson: true, href: 'https://jackson-classroom.github.io/physics/forces/newtons-first-law/', title: 'Newton’s first law', label: 'Mr. Jackson’s lesson', text: 'Free-body diagrams: balanced or unbalanced?', kind: 'Lesson' }, { lesson: true, href: 'https://jackson-classroom.github.io/physics/forces/net-force/', title: 'Net force and F = ma', label: 'Mr. Jackson’s lesson', text: 'Find the net force, then the acceleration.', kind: 'Lesson' }] },
       { n: 'Unit 4', t: 'Circular motion and gravity', ids: ['circular', 'gravity'] },
-      { n: 'Unit 5', t: 'Work, power and energy', ids: ['skatepark', 'power', 'workenergy'] },
+      { n: 'Unit 5', t: 'Work, power and energy', ids: ['skatepark', 'power', 'workenergy'], links: [{ href: 'story/mousetrap.html', title: 'How does one ball set off 4,000 traps?', label: 'PhysLab story', text: 'Spring energy as an area, where it goes, a mousetrap car, then chain reactions.', kind: 'Story' }, { href: 'story/jello.html', title: 'How much energy does a Jell-O pool take?', label: 'PhysLab story', text: 'Q = mcΔT for 550 gallons a day, time = energy ÷ power, and why you float but can’t swim.', kind: 'Story' }] },
       { n: 'Unit 6', t: 'Momentum', ids: ['collisions', 'impulse'] },
       { n: 'Unit 7', t: 'Waves and sound', ids: ['waves', 'sound'] },
       { n: 'Unit 8', t: 'Light and optics', ids: ['color', 'refraction', 'lenses'] }
@@ -31,7 +31,7 @@ BioLab.COURSES = [
       { n: 'Unit 2', t: 'Two-dimensional motion', ids: ['vectors2d', 'projectile'], links: [{ href: 'story/cannon.html', title: 'Can you sink the shot?', label: 'PhysLab story', text: 'A tennis-ball launcher at an angle: components, 45°, two angles that work, and real air.', kind: 'Story' }] },
       { n: 'Unit 3', t: 'Forces and Newton’s laws', ids: ['forces', 'friction', 'incline', 'elevator', 'twobody', 'atwood'] },
       { n: 'Unit 4', t: 'Circular motion and gravity', ids: ['circular', 'gravity'] },
-      { n: 'Unit 5', t: 'Work, power and energy', ids: ['skatepark', 'power', 'workenergy', 'springs'] },
+      { n: 'Unit 5', t: 'Work, power and energy', ids: ['skatepark', 'power', 'workenergy', 'springs'], links: [{ href: 'story/mousetrap.html', title: 'How does one ball set off 4,000 traps?', label: 'PhysLab story', text: 'Spring energy as an area, where it goes, a mousetrap car, then chain reactions.', kind: 'Story' }, { href: 'story/jello.html', title: 'How much energy does a Jell-O pool take?', label: 'PhysLab story', text: 'Q = mcΔT for 550 gallons a day, time = energy ÷ power, and why you float but can’t swim.', kind: 'Story' }] },
       { n: 'Unit 6', t: 'Momentum and collisions', ids: ['collisions', 'impulse'] },
       { n: 'Unit 7', t: 'Waves and sound', ids: ['pendulum', 'waves', 'sound'] },
       { n: 'Unit 8', t: 'Optics', ids: ['color', 'refraction', 'lenses'] },
@@ -43,12 +43,12 @@ BioLab.COURSES = [
     units: [
       { n: 'Unit 1', t: 'Kinematics', ids: ['motion1d', 'freefall', 'vectors2d', 'projectile', 'linearize'], links: [{ href: 'story/cannon.html', title: 'Can you sink the shot?', label: 'PhysLab story', text: 'A tennis-ball launcher at an angle: components, 45°, two angles that work, and real air.', kind: 'Story' }] },
       { n: 'Unit 2', t: 'Force and translational dynamics', ids: ['forces', 'friction', 'incline', 'elevator', 'atwood', 'twobody', 'circular', 'gravity'] },
-      { n: 'Unit 3', t: 'Work, energy and power', ids: ['skatepark', 'power', 'workenergy', 'springs'] },
+      { n: 'Unit 3', t: 'Work, energy and power', ids: ['skatepark', 'power', 'workenergy', 'springs'], links: [{ href: 'story/mousetrap.html', title: 'How does one ball set off 4,000 traps?', label: 'PhysLab story', text: 'Spring energy as an area, where it goes, a mousetrap car, then chain reactions.', kind: 'Story' }, { href: 'story/jello.html', title: 'How much energy does a Jell-O pool take?', label: 'PhysLab story', text: 'Q = mcΔT for 550 gallons a day, time = energy ÷ power, and why you float but can’t swim.', kind: 'Story' }] },
       { n: 'Unit 4', t: 'Linear momentum', ids: ['collisions', 'impulse'] },
       { n: 'Unit 5', t: 'Torque and rotational dynamics', ids: ['torque', 'rotation'] },
       { n: 'Unit 6', t: 'Energy and momentum of rotating systems', ids: ['rotation'] },
       { n: 'Unit 7', t: 'Oscillations', ids: ['pendulum', 'springs'] },
-      { n: 'Unit 8', t: 'Fluids', ids: ['buoyancy', 'fluidflow'], links: [{ href: 'story/vacuum.html', title: 'Can air alone fire a ping-pong ball?', label: 'PhysLab story', text: 'Pressure = force ÷ area, from one LEGO brick to a vacuum cannon, and why Denver’s air pushes less.', kind: 'Story' }] }
+      { n: 'Unit 8', t: 'Fluids', ids: ['buoyancy', 'fluidflow'], links: [{ href: 'story/vacuum.html', title: 'Can air alone fire a ping-pong ball?', label: 'PhysLab story', text: 'Pressure = force ÷ area, from one LEGO brick to a vacuum cannon, and why Denver’s air pushes less.', kind: 'Story' }, { href: 'story/jello.html', title: 'How much energy does a Jell-O pool take?', label: 'PhysLab story', text: 'Q = mcΔT for 550 gallons a day, time = energy ÷ power, and why you float but can’t swim.', kind: 'Story' }] }
     ],
     further: ['rocket', 'chaos', 'relativity', 'photoelectric', 'doubleslit'] },
   { id: 'apc',finals:[{"t": "AP Physics C fall final review", "units": [0, 1, 2], "note": "Covers kinematics, Newton’s laws, work, energy and momentum. Add rotation if your class has reached it. Your teacher decides what is on the final, so check the study guide."}], name: 'AP Physics C',
