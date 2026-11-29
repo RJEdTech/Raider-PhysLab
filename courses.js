@@ -70,7 +70,7 @@ BioLab.COURSES = [
       { n: 'Unit 1', t: 'Forces and the design process', ids: ['forces', 'torque'] },
       { n: 'Unit 2', t: 'Structures: the roof truss', ids: ['forces', 'twobody', 'incline'], links: [{ href: 'https://rjedtech.github.io/Raider-MathLab/truss', title: 'Truss forces', label: 'Raider MathLab', text: 'Find the force in each member of a roof truss.', kind: 'MathLab' }, { href: 'https://rjedtech.github.io/Raider-MathLab/ramp', title: 'Ramp slope', label: 'Raider MathLab', text: 'Rise, run and the angle of a ramp.', kind: 'MathLab' }] },
       { n: 'Unit 3', t: 'Earthquake tower and vibrations', ids: ['quaketower', 'springs', 'pendulum'] },
-      { n: 'Unit 4', t: 'Mousetrap car: energy, gears and friction', ids: ['gears', 'skatepark', 'power', 'friction', 'rotation', 'torque'] },
+      { n: 'Unit 4', t: 'Mousetrap car: energy, gears and friction', ids: ['gears', 'skatepark', 'power', 'friction', 'rotation', 'torque'], links: [{ href: 'story/mousetrap.html', title: 'How does one ball set off 4,000 traps?', label: 'PhysLab story', text: 'One mousetrap’s energy, a car that doesn’t spin its wheels, then chain reactions.', kind: 'Story' }] },
       { n: 'Unit 5', t: 'Aerospace, fluids and the egg drop', ids: ['projectile', 'fluidflow', 'rocket', 'impulse'], links: [{ href: 'story/eggdrop.html', title: 'Can an egg survive a fall from space?', label: 'PhysLab story', text: 'An egg from 30.5 km up: drag, end speed, impulse, then design your own egg drop.', kind: 'Story' }] },
       { n: 'Unit 6', t: 'Final design project', ids: ['quaketower', 'gears', 'impulse'] }
     ],
