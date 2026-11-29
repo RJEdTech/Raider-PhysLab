@@ -1,0 +1,21 @@
+/* Test yourself questions for "Can an egg survive a fall from space?" (egg drop story). Steps are 1-based story steps. */
+TestYourself.mount({lab:'PhysLab',id:'eggdrop',title:'Raider PhysLab · Can an egg survive a fall from space?',el:'#ty',scrollTo:'#stagebox',go:i=>window.__story.go(i),
+ questions:[
+ {q:'A skydiver doubles her speed. How many times bigger is the drag on her?',answer:4,tol:.01,unit:'times',
+  hint:v=>Math.abs(v-2)<.01?'Drag does not grow in step with speed. It grows with speed squared: (2 × speed)² = ?':'Drag grows with speed squared. What is 2²?',step:3,stepName:'drag and speed',
+  why:'Drag grows with speed squared, so twice the speed gives 2² = 4 times the drag.'},
+ {q:'A skydiver is falling at a steady terminal velocity. What is the net force on her?',choices:['Zero: drag equals her weight','Downward: gravity is still pulling','Upward: drag is bigger than her weight','It depends on how high she is'],answer:0,
+  hint:'Her speed is not changing. What does Newton’s first law say about the net force when the speed stays the same?',step:4,stepName:'terminal velocity',
+  why:'Steady speed means no acceleration, so the forces balance: drag up equals weight down, and the net force is zero.'},
+ {q:'Below about 25 km, the egg is still falling but its speed goes down. Why?',choices:['The air gets thicker, so drag becomes bigger than the weight','Gravity gets weaker closer to the ground','The egg runs out of speed','The egg gets lighter as it falls'],answer:0,
+  hint:'Watch the red and blue arrows in the full fall. Which one is longer while the speed line drops?',step:6,stepName:'the full fall',
+  why:'Thicker air pushes back harder. When drag is bigger than the weight, the net force points up, so the egg slows down even while it falls.'},
+ {q:'An egg moving at 10 m/s stops in a 2 cm cushion. A second, identical egg at the same speed stops in a 10 cm cushion. How many times smaller is the average force on the second egg?',answer:5,tol:.01,unit:'times',
+  hint:'The momentum to remove is the same. Force = m v² ÷ (2 × stopping distance). The distance is 5 times longer, so…',step:7,stepName:'the landing',
+  why:'The same impulse spread over a stop 5 times longer means a force 5 times smaller.'},
+ {q:'Ignoring air, a ball is dropped from 20 m. How fast is it going when it hits the ground? (v = √(2 g h), g = 9.8 m/s²)',answer:19.8,tol:.3,unit:'m/s',
+  hint:'2 × 9.8 × 20 = 392. Now take the square root.',step:2,stepName:'no air',
+  why:'v = √(2 × 9.8 × 20) = √392 ≈ 19.8 m/s.'},
+ {q:'You swap your egg’s parachute for one twice as wide. What happens to its end speed?',choices:['It is cut in half','It is cut to a quarter','It stays the same','It doubles'],answer:0,
+  hint:'Twice as wide is 4 times the area. End speed = √(2 m g ÷ ρ C A). What is the square root of 4?',step:9,stepName:'your build',
+  why:'Twice the width gives 4 times the area, and the end speed goes with 1 ÷ √A, so it drops to 1/√4 = 1/2.'}]});
