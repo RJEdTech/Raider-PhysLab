@@ -211,7 +211,7 @@ L.rocket={
   ],
   useIt:[
     {do:'For a bottle rocket, fill about a third with water and pump to the safe limit.',why:'Too little water means little mass to throw; too much leaves too little air to push it. A third is the sweet spot.'},
-    {do:'Hold a garden hose with both hands when you open the nozzle.',why:'The water shooting forward pushes the hose back, the same equal-and-opposite kick that drives a rocket.'},
+    {do:'Hold a garden hose with both hands when you open the nozzle.',why:'The water rushing forward pushes the hose back, the same equal-and-opposite kick that drives a rocket.'},
     {do:'Push off a wall, not the floor, to glide farther on a skateboard or ice.',why:'You move by pushing something the other way. The harder and faster you push it, the more speed you get.'}],
   tryIt:[{title:'the balloon rocket (10 minutes)',steps:['Thread a long string through a straw and tie it tight across a room.','Blow up a balloon, hold it shut and tape it to the straw.','Let go. Then try again with the balloon only half blown up.'],look:'The balloon shoots along the string by pushing air backward. Less air to throw means less speed, the same as a rocket with less fuel.'}]};
 R.rocket={questions:[
