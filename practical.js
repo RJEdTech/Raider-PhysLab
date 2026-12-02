@@ -5,7 +5,7 @@ projectile: {
   uses: [
     'Long jump: jumpers take off at about 20°, not 45°, because jumping steeper costs them running speed.',
     'Garden hose: tilt the nozzle up to reach the far end of the yard. Air drag makes the best angle a little under 45°.',
-    'Basketball: a higher arc gives the ball a bigger opening at the rim, which is why shooters are coached to put air under the shot.'
+    'Basketball: a higher arc gives the ball a bigger opening at the rim, which is why players are coached to put air under the shot.'
   ],
   answer: 'At 15 m/s on flat ground the ball carries 23 m at 45°, and any angle from about 21° to 69° clears 15 m. You have a lot of room for error, as long as you avoid very flat or very steep throws.',
   takeaway: 'On flat ground, aim near 45° for the most distance. Angles the same distance from 45°, like 30° and 60°, land in the same place, so you always have a low option and a high option.',
