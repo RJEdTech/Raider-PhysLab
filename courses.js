@@ -38,7 +38,7 @@ BioLab.COURSES = [
       { n: 'Unit 9', t: 'Circuits and electricity', ids: ['coulomb', 'circuit', 'magnetism'] }
     ],
     further: ['rocket', 'chaos', 'relativity', 'photoelectric', 'doubleslit'] },
-  { id: 'ap1',finals:[{"t": "AP Physics 1 fall final review", "units": [0, 1, 2, 3], "note": "Covers AP Units 1 to 4: kinematics, dynamics, energy and momentum. Your teacher decides what is on the final, so check the study guide."}], name: 'AP Physics 1',
+  { id: 'ap1',finals:[{"t": "AP Physics 1 fall final review", "units": [0, 1, 2, 3], "note": "Covers AP Units 1 to 4: kinematics, dynamics, energy and momentum. Your teacher decides what is on the final, so check the study guide. For AP-style drill, try <a href=\"https://wpwillson.github.io/Physics-Study-Game/?course=p1\" target=\"_blank\" rel=\"noopener\">Mr. Willson’s AP Physics Study Showdown</a>."}], name: 'AP Physics 1',
     blurb: 'Tools in the order AP Physics 1 covers them, matching the AP units.',
     units: [
       { n: 'Unit 1', t: 'Kinematics', ids: ['motion1d', 'freefall', 'vectors2d', 'projectile', 'linearize'], links: [{ href: 'story/cannon.html', title: 'Can you sink the shot?', label: 'PhysLab story', text: 'A tennis-ball launcher at an angle: components, 45°, two angles that work, and real air.', kind: 'Story' }] },
@@ -51,7 +51,7 @@ BioLab.COURSES = [
       { n: 'Unit 8', t: 'Fluids', ids: ['buoyancy', 'fluidflow'], links: [{ href: 'story/vacuum.html', title: 'Can air alone fire a ping-pong ball?', label: 'PhysLab story', text: 'Pressure = force ÷ area, from one LEGO brick to a vacuum cannon, and why Denver’s air pushes less.', kind: 'Story' }, { href: 'story/jello.html', title: 'How much energy does a Jell-O pool take?', label: 'PhysLab story', text: 'Q = mcΔT for 550 gallons a day, time = energy ÷ power, and why you float but can’t swim.', kind: 'Story' }] }
     ],
     further: ['rocket', 'chaos', 'relativity', 'photoelectric', 'doubleslit'] },
-  { id: 'apc',finals:[{"t": "AP Physics C fall final review", "units": [0, 1, 2], "note": "Covers kinematics, Newton’s laws, work, energy and momentum. Add rotation if your class has reached it. Your teacher decides what is on the final, so check the study guide."}], name: 'AP Physics C',
+  { id: 'apc',finals:[{"t": "AP Physics C fall final review", "units": [0, 1, 2], "note": "Covers kinematics, Newton’s laws, work, energy and momentum. Add rotation if your class has reached it. Your teacher decides what is on the final, so check the study guide. For AP-style drill, try <a href=\"https://wpwillson.github.io/Physics-Study-Game/?course=cm\" target=\"_blank\" rel=\"noopener\">Mr. Willson’s AP Physics Study Showdown</a>."}], name: 'AP Physics C',
     blurb: 'Tools in the order AP Physics C covers them: Mechanics in the fall, Electricity and Magnetism in the spring.',
     units: [
       { n: 'Fall', t: 'Kinematics', ids: ['motion1d', 'projectile', 'linearize'] },
