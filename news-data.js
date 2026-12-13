@@ -8,6 +8,118 @@
    name agencies and programs, never parties; no em dashes. */
 window.RAIDER_NEWS = [
  {
+  "id": "us-solar-300-gw-2026",
+  "week": "2026-12-13",
+  "date": "2026-12-07",
+  "title": "US solar passes 300 gigawatts, and Texas is now the top solar state",
+  "summary": "The US topped 300 GW of installed solar capacity in the third quarter of 2026, adding 10.4 GW in three months. Texas passed California for the most solar capacity.",
+  "numbers": [
+   "The US topped 300 GW of installed solar capacity (measured in DC) in Q3 2026 (<a href=\"https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/\" target=\"_blank\" rel=\"noopener\">Electrek, reporting SEIA and Wood Mackenzie, Dec 7, 2026</a>).",
+   "The US added 10.4 GW of solar in Q3 2026 (<a href=\"https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/\" target=\"_blank\" rel=\"noopener\">Electrek, reporting SEIA and Wood Mackenzie, Dec 7, 2026</a>), after 11.4 GW in Q2 2026 (<a href=\"https://seia.org/research-resources/solar-market-insight-report-q3-2026/\" target=\"_blank\" rel=\"noopener\">SEIA and Wood Mackenzie, Solar Market Insight Q3 2026 (Q2 data), Sept 10, 2026</a>).",
+   "Texas passed California to become the largest solar state by total capacity; Texas installed 6.6 GW through September, and Arizona added 1.5 GW in its biggest quarter ever (<a href=\"https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/\" target=\"_blank\" rel=\"noopener\">Electrek, reporting SEIA and Wood Mackenzie, Dec 7, 2026</a>).",
+   "Solar plus storage made up 76% of new power capacity in the first nine months of 2026 (<a href=\"https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/\" target=\"_blank\" rel=\"noopener\">Electrek, reporting SEIA and Wood Mackenzie, Dec 7, 2026</a>).",
+   "Wood Mackenzie expects total US solar capacity to double over the next five years, with a modest dip in yearly installs from 2029 (<a href=\"https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/\" target=\"_blank\" rel=\"noopener\">Electrek, reporting SEIA and Wood Mackenzie, Dec 7, 2026</a>).",
+   "Residential solar had its weakest quarter in six years (<a href=\"https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/\" target=\"_blank\" rel=\"noopener\">Electrek, reporting SEIA and Wood Mackenzie, Dec 7, 2026</a>)."
+  ],
+  "concept": {
+   "title": "Power is not energy: capacity factor",
+   "html": "A <b>gigawatt (GW)</b> is a rate of energy flow, like a pipe's width. <b>Energy</b> is power &times; time, in watt-hours. A 300 GW fleet only makes 300 GW at noon on a clear day. Averaged over day, night, clouds and winter, solar panels produce a fraction of their rating. That fraction is the <b>capacity factor</b>: energy per year = rated power &times; 8,760 h &times; capacity factor. Panel <b>efficiency</b> is a different idea: the share of sunlight hitting a panel (about 1,000 W/m<sup>2</sup> at full sun) that becomes electricity."
+  },
+  "hook": {
+   "prompt": "Teaching assumptions: a 20% capacity factor, 1,000 W/m<sup>2</sup> of full sunlight, 20% panel efficiency, and 400 W panels.",
+   "parts": [
+    {
+     "label": "(a) How much energy would 300 GW of solar make in a year at a 20% capacity factor, in terawatt-hours? One decimal.",
+     "answer": 525.6,
+     "tol": 1,
+     "unit": "TWh"
+    },
+    {
+     "label": "(b) How many square kilometers of panels does Q3's 10.4 GW need, at 1,000 W/m² and 20% efficiency?",
+     "answer": 52,
+     "tol": 0.5,
+     "unit": "km²"
+    },
+    {
+     "label": "(c) How many 400 W panels make up 10.4 GW, in millions?",
+     "answer": 26,
+     "tol": 0.1,
+     "unit": "million panels"
+    }
+   ],
+   "worked": "(a) 300 GW &times; 8,760 h &times; 0.20 = 525,600 GWh = <b>525.6 TWh</b>. (b) Each m<sup>2</sup> makes 1,000 &times; 0.20 = 200 W at full sun. 10.4 &times; 10<sup>9</sup> W &divide; 200 W/m<sup>2</sup> = 5.2 &times; 10<sup>7</sup> m<sup>2</sup> = <b>52 km<sup>2</sup></b> of panel surface (real farms need more land for spacing). (c) 10.4 &times; 10<sup>9</sup> &divide; 400 = 2.6 &times; 10<sup>7</sup>, or <b>26 million panels</b> in one quarter."
+  },
+  "hides": "Capacity (GW) is not electricity made (GWh). Solar's capacity is counted in DC, the panels' rating, which is higher than the AC power that reaches the grid. A record total can come with a slowdown: Q3 additions were lower than Q2's, and home solar had its weakest quarter in six years. The five-year forecast is a projection that depends on tax-credit rules and prices.",
+  "evidence": "Moderate: an industry market report (SEIA, a trade association, with the analytics firm Wood Mackenzie), read through trade press; the Q4 report page itself could not be opened, so the 300 GW and 10.4 GW figures come from Electrek.",
+  "investigate": "Use the <a href=\"https://www.eia.gov/electricity/data/browser/\" target=\"_blank\" rel=\"noopener\">EIA Electricity Data Browser</a> to find how much electricity solar actually generated in Texas and California last year. Divide by each state's capacity times 8,760 h to estimate a real capacity factor.",
+  "related": [
+   {
+    "href": "index.html#power",
+    "label": "Work and power"
+   },
+   {
+    "href": "index.html#photoelectric",
+    "label": "The photoelectric effect: light as photons"
+   }
+  ]
+ },
+ {
+  "id": "colorado-arroyo-2-solar-2026",
+  "week": "2026-12-13",
+  "date": "2026-12-03",
+  "title": "Colorado: the state's largest solar farm starts sending power from Pueblo County",
+  "summary": "Xcel Energy announced that its 335-megawatt Arroyo 2 Solar project in Pueblo County began commercial operation. It connects at the Comanche substation and will take over the grid connection of a coal unit when that unit retires.",
+  "numbers": [
+   "Arroyo 2 is a 335 MW solar project in Pueblo County; Xcel announced on Dec 3 that it had started sending power to the grid (<a href=\"https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online/\" target=\"_blank\" rel=\"noopener\">Electrek, Dec 4, 2026</a>).",
+   "It is the largest operating solar farm in Colorado and the 27th largest in the US, per Xcel (<a href=\"https://now.solar/2026/12/05/xcel-energy-begins-operating-the-largest-solar-farm-in-colorado-delivering-carbon-free-energy-ark-valley-voice/\" target=\"_blank\" rel=\"noopener\">Ark Valley Voice via Now.Solar, Dec 4, 2026</a>).",
+   "It interconnects at Pueblo's Comanche substation and will take over the grid connection of Comanche Unit 2 (coal) once that unit retires (<a href=\"https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online/\" target=\"_blank\" rel=\"noopener\">Electrek, Dec 4, 2026</a>).",
+   "About 500 local construction jobs, plus several operations jobs (<a href=\"https://now.solar/2026/12/05/xcel-energy-begins-operating-the-largest-solar-farm-in-colorado-delivering-carbon-free-energy-ark-valley-voice/\" target=\"_blank\" rel=\"noopener\">Ark Valley Voice via Now.Solar, Dec 4, 2026</a>).",
+   "About $765,000 a year in property taxes and an estimated $27 million in local tax revenue over the project's life (<a href=\"https://now.solar/2026/12/05/xcel-energy-begins-operating-the-largest-solar-farm-in-colorado-delivering-carbon-free-energy-ark-valley-voice/\" target=\"_blank\" rel=\"noopener\">Ark Valley Voice via Now.Solar, Dec 4, 2026</a>).",
+   "Completed on time and on budget, per the utility (<a href=\"https://now.solar/2026/12/05/xcel-energy-begins-operating-the-largest-solar-farm-in-colorado-delivering-carbon-free-energy-ark-valley-voice/\" target=\"_blank\" rel=\"noopener\">Ark Valley Voice via Now.Solar, Dec 4, 2026</a>)."
+  ],
+  "concept": {
+   "title": "From megawatts to homes: energy = power × time",
+   "html": "A plant's <b>rating</b> (335 MW) is its power at full output. To estimate the <b>energy</b> it makes in a year, multiply by the hours in a year (8,760) and by the <b>capacity factor</b>, the average fraction of full output once nights, clouds, winter and sun angle are counted. Then divide by how much one home uses in a year to get \"homes powered\". Each step adds an assumption, so \"powers X homes\" is always an estimate. Reusing a coal plant's grid connection matters too: power lines and transformers already built to carry hundreds of megawatts can carry solar power instead."
+  },
+  "hook": {
+   "prompt": "Teaching assumptions: a 25% capacity factor and 10,000 kWh per home per year.",
+   "parts": [
+    {
+     "label": "(a) How much energy would 335 MW make in a year at a 25% capacity factor, in GWh? Round to the nearest whole number.",
+     "answer": 734,
+     "tol": 2,
+     "unit": "GWh"
+    },
+    {
+     "label": "(b) About how many homes is that, at 10,000 kWh each? Round to the nearest hundred.",
+     "answer": 73400,
+     "tol": 200,
+     "unit": "homes"
+    },
+    {
+     "label": "(c) $27 million in lifetime taxes at $765,000 a year implies what project life? One decimal.",
+     "answer": 35.3,
+     "tol": 0.2,
+     "unit": "years"
+    }
+   ],
+   "worked": "(a) 335 MW &times; 8,760 h &times; 0.25 = 733,650 MWh = <b>about 734 GWh</b>. (b) 733,650,000 kWh &divide; 10,000 kWh = 73,365, or <b>about 73,400 homes</b>. (c) $27,000,000 &divide; $765,000 = <b>35.3 years</b>, a reasonable life for a solar farm, so the two tax numbers agree."
+  },
+  "hides": "The coverage does not say whether 335 MW is the AC grid rating or the DC panel rating, and gives no capacity factor, acreage or homes figure, so the hook uses teaching assumptions. \"Largest\" and \"27th largest\" are the utility's own claims. A solar farm makes power only in daylight; the coverage did not mention batteries.",
+  "evidence": "Moderate: a utility announcement reported by trade press and a local outlet; Xcel's own release was not opened.",
+  "investigate": "Look up Colorado on the <a href=\"https://www.eia.gov/electricity/data/browser/\" target=\"_blank\" rel=\"noopener\">EIA Electricity Data Browser</a>. What share of the state's electricity came from solar last year, and how has it changed in five years?",
+  "related": [
+   {
+    "href": "index.html#power",
+    "label": "Work and power"
+   },
+   {
+    "href": "index.html#circuit",
+    "label": "Circuit builder: series, parallel and Ohm’s law"
+   }
+  ]
+ },
+ {
   "id": "us-storage-200-gwh-2026",
   "week": "2026-11-22",
   "date": "2026-11-17",
