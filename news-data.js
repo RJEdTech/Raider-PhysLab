@@ -8,6 +8,63 @@
    name agencies and programs, never parties; no em dashes. */
 window.RAIDER_NEWS = [
  {
+  "id": "china-bev-outsell-combustion-2026",
+  "week": "2026-12-20",
+  "date": "2026-12-10",
+  "title": "In China, fully electric cars outsold gasoline and diesel cars over a whole year for the first time",
+  "summary": "Ember's data show battery-electric cars were 41% of new car registrations in China in the 12 months to November 2026, just ahead of petrol, diesel and conventional hybrid cars combined at 40%. In November alone, electric cars outsold combustion cars nearly two to one.",
+  "numbers": [
+   "12 months to November 2026: battery-electric cars 41% of new car registrations; petrol, diesel and conventional hybrid cars combined 40% (<a href=\"https://ember-energy.org/latest-updates/fully-electric-cars-outsell-combustion-cars-in-china-for-the-first-time-over-a-12-month-period\" target=\"_blank\" rel=\"noopener\">Ember, Dec 10, 2026</a>; <a href=\"https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/\" target=\"_blank\" rel=\"noopener\">Electrek, Dec 11, 2026</a>).",
+   "November 2026: a record 899,000 battery-electric cars vs 471,000 combustion cars (<a href=\"https://ember-energy.org/latest-updates/fully-electric-cars-outsell-combustion-cars-in-china-for-the-first-time-over-a-12-month-period\" target=\"_blank\" rel=\"noopener\">Ember, Dec 10, 2026</a>).",
+   "Battery-electric cars first outsold combustion cars in a single month in April 2026; the combustion share has fallen from 52% in December 2024 to 40% (<a href=\"https://ember-energy.org/latest-updates/fully-electric-cars-outsell-combustion-cars-in-china-for-the-first-time-over-a-12-month-period\" target=\"_blank\" rel=\"noopener\">Ember, Dec 10, 2026</a>).",
+   "Plug-in hybrids stayed around 20% of the market (<a href=\"https://ember-energy.org/latest-updates/fully-electric-cars-outsell-combustion-cars-in-china-for-the-first-time-over-a-12-month-period\" target=\"_blank\" rel=\"noopener\">Ember, Dec 10, 2026</a>).",
+   "January to November 2026: overall car sales fell 22% from a year earlier, and battery-electric sales fell 2.7% (<a href=\"https://ember-energy.org/latest-updates/fully-electric-cars-outsell-combustion-cars-in-china-for-the-first-time-over-a-12-month-period\" target=\"_blank\" rel=\"noopener\">Ember, Dec 10, 2026</a>); Electrek notes China cut its purchase-tax break for EVs to a 50% reduction in 2026 (<a href=\"https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/\" target=\"_blank\" rel=\"noopener\">Electrek, Dec 11, 2026</a>).",
+   "Ember estimates China's electric car fleet displaces about 319 million barrels of crude oil a year, worth $31.6 billion at $99 a barrel (<a href=\"https://ember-energy.org/latest-updates/fully-electric-cars-outsell-combustion-cars-in-china-for-the-first-time-over-a-12-month-period\" target=\"_blank\" rel=\"noopener\">Ember, Dec 10, 2026</a>).",
+   "Worldwide, 2.26 million EVs were sold in November 2026, the year's highest month (<a href=\"https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/\" target=\"_blank\" rel=\"noopener\">Electrek, reporting Benchmark Mineral Intelligence, Dec 9, 2026</a>)."
+  ],
+  "concept": {
+   "title": "Where the energy goes: engines vs motors",
+   "html": "A barrel of crude oil holds about 6.1 billion joules of chemical energy. A gasoline engine turns only about 20% to 30% of the fuel's energy into motion; the rest leaves as <b>heat</b> in the exhaust and radiator. An electric motor turns roughly 85% to 90% of the battery's energy into motion. So an EV needs far less energy per kilometer at the wheels' end, although the power plant that made its electricity also loses energy as heat. Energy divided by time is <b>power</b>: spreading a year's oil energy over the seconds in a year gives an average power in watts."
+  },
+  "hook": {
+   "prompt": "Use the Ember figures plus the teaching value of 6.1 GJ (6.1 &times; 10<sup>9</sup> J) per barrel and 365 days in a year.",
+   "parts": [
+    {
+     "label": "(a) In November, how many electric cars were sold per combustion car (899,000 vs 471,000)? Two decimals.",
+     "answer": 1.91,
+     "tol": 0.01,
+     "unit": "to 1"
+    },
+    {
+     "label": "(b) How much chemical energy is in 319 million barrels, in exajoules (1 EJ = 10<sup>18</sup> J)? Two decimals.",
+     "answer": 1.95,
+     "tol": 0.01,
+     "unit": "EJ"
+    },
+    {
+     "label": "(c) Spread evenly over a year, what average power is that, in gigawatts?",
+     "answer": 61.7,
+     "tol": 0.3,
+     "unit": "GW"
+    }
+   ],
+   "worked": "(a) 899,000 &divide; 471,000 = <b>1.91</b> to 1. (b) 3.19 &times; 10<sup>8</sup> &times; 6.1 &times; 10<sup>9</sup> J = 1.946 &times; 10<sup>18</sup> J = <b>1.95 EJ</b>. (c) A year is 365 &times; 86,400 = 3.1536 &times; 10<sup>7</sup> s. 1.946 &times; 10<sup>18</sup> &divide; 3.1536 &times; 10<sup>7</sup> = 6.17 &times; 10<sup>10</sup> W = <b>61.7 GW</b>, the output of dozens of large power plants. Most of it would have become waste heat in engines."
+  },
+  "hides": "Registrations count new cars, not the cars on the road; most of China's fleet still burns fuel. Much of China's electricity still comes from coal, so EVs move emissions to power plants rather than removing them. The oil figure is Ember's estimate and depends on assumed driving and fuel use. Total car sales fell 22%, so part of the share shift is combustion sales falling faster. The 6.1 GJ per barrel is a teaching value.",
+  "evidence": "Moderate to strong: registration data compiled by Ember, an independent energy think tank, read on Ember's own release and in trade press. Electrek describes the oil savings as from \"BEVs and PHEVs\", while Ember says \"electric car fleet\"; Ember's wording is used.",
+  "investigate": "Open <a href=\"https://ember-energy.org/data/ev-sales-tracker/?entity=China\" target=\"_blank\" rel=\"noopener\">Ember's EV sales tracker</a>. Pick another country and find the month its battery-electric share was highest.",
+  "related": [
+   {
+    "href": "index.html#power",
+    "label": "Work and power"
+   },
+   {
+    "href": "index.html#workenergy",
+    "label": "Work into energy"
+   }
+  ]
+ },
+ {
   "id": "us-solar-300-gw-2026",
   "week": "2026-12-13",
   "date": "2026-12-07",
